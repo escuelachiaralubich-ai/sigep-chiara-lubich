@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: sigep-chiara-lubich
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.maxUploadSize 5
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: sigep-db
+          property: connectionString
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+databases:
+  - name: sigep-db
+    plan: free

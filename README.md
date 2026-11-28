@@ -1,0 +1,1 @@
+Piloto con datos ficticios exclusivamente. Configurar ADMIN_EMAIL y ADMIN_PASSWORD (16 caracteres o mas) en Render, nunca en GitHub. No usar datos reales hasta auditoria. El plan gratuito depende de disponibilidad y puede caducar.
